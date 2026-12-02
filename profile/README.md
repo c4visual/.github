@@ -1,4 +1,9 @@
-<img src="banner.png" alt="C4visual: one enterprise model, four perspectives: processes, data, systems and capabilities">
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/c4visual/c4visual/main/docs/assets/c4visual-wordmark-dark.png">
+    <img src="https://raw.githubusercontent.com/c4visual/c4visual/main/docs/assets/c4visual-wordmark-light.png" width="220" alt="C4visual">
+  </picture>
+</h1>
 
 **One living map of a manufacturing company's systems, processes and master data, from the ERP
 down to the shop floor, kept current by the departments themselves.**
